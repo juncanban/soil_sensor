@@ -1,8 +1,8 @@
 {
-  "version": "0.6.64",
-  "version_code": 71,
-  "apk": "soil-studio-0.6.64-debug.apk",
-  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.64/soil-studio-0.6.64-debug.apk",
-  "sha256": "F01FBA988D64E76AACDC812A0F383EFD47A8DE3782FBEF5F226B290069576326",
-  "notes": "Hfseed 0.6.64。监测页土壤盐分、速效氮、速效磷、速效钾每张卡只留读数下面的一条进度。"
+  "version": "0.6.65",
+  "version_code": 72,
+  "apk": "soil-studio-0.6.65-debug.apk",
+  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.65/soil-studio-0.6.65-debug.apk",
+  "sha256": "07F5CB36AE1790134BF46ED78D3E927BB77EEAECB70888519F9FA459731ECCBC",
+  "notes": "Hfseed 0.6.65。安装更新前核对安装包。更新进行中如果出现更新的版本，会改下最新版。"
 }
