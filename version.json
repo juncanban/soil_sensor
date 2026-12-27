@@ -1,8 +1,8 @@
 {
-  "version": "0.6.76",
-  "version_code": 83,
-  "apk": "soil-studio-0.6.76-debug.apk",
-  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.76/soil-studio-0.6.76-debug.apk",
-  "sha256": "90D190A2F72771A95BCDB7B454EACF39758A0B32F2F861449B7252E1F4EC18AC",
-  "notes": "Hfseed 0.6.76。按住说话会在一句结束后继续听，松手后收齐整段再发送。安装按钮改成同样大小。"
+  "version": "0.6.77",
+  "version_code": 84,
+  "apk": "soil-studio-0.6.77-debug.apk",
+  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.77/soil-studio-0.6.77-debug.apk",
+  "sha256": "638C5F63B42A1B38B4AA3C3E4E1280AD3622858A618A48F1F41DDA117DD4CEDF",
+  "notes": "Hfseed 0.6.77。Android 12 按住说话时同一个识别器会一直拿着麦克风。有本机识别时先用本机识别，网络失败后换下一个服务。"
 }
