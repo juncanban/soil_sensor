@@ -1,8 +1,8 @@
 {
-  "version": "0.6.72",
-  "version_code": 79,
-  "apk": "soil-studio-0.6.72-debug.apk",
-  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.72/soil-studio-0.6.72-debug.apk",
-  "sha256": "ED3AB04E226E42B8D0A3984668EAD08FCB60C66DBB271717B9943D52AEFFB7F7",
-  "notes": "Hfseed 0.6.72。按住说话会留下整段录音并继续识别后面的句子。松手后如果结果还没出来，会转圈等待再发送。"
+  "version": "0.6.73",
+  "version_code": 80,
+  "apk": "soil-studio-0.6.73-debug.apk",
+  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.73/soil-studio-0.6.73-debug.apk",
+  "sha256": "DA5905FB63E2C7BA9240D08E32C92A1B0F1D35D8C25C2E72A1EBD298D4BAA70E",
+  "notes": "Hfseed 0.6.73。一次语音识别结束后删掉这次录音，下一次按住说话重新录。"
 }
