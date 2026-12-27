@@ -1,8 +1,8 @@
 {
-  "version": "0.6.71",
-  "version_code": 78,
-  "apk": "soil-studio-0.6.71-debug.apk",
-  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.71/soil-studio-0.6.71-debug.apk",
-  "sha256": "BFF971A51B9847CD8D4C231B1EB60E6F7085896B763527E20F97A9A3554C618D",
-  "notes": "Hfseed 0.6.71。台账 Excel 带标题、汇总、蓝底表头，列宽按数据和单位留开。"
+  "version": "0.6.72",
+  "version_code": 79,
+  "apk": "soil-studio-0.6.72-debug.apk",
+  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.72/soil-studio-0.6.72-debug.apk",
+  "sha256": "ED3AB04E226E42B8D0A3984668EAD08FCB60C66DBB271717B9943D52AEFFB7F7",
+  "notes": "Hfseed 0.6.72。按住说话会留下整段录音并继续识别后面的句子。松手后如果结果还没出来，会转圈等待再发送。"
 }
