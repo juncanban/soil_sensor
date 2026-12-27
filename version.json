@@ -1,8 +1,8 @@
 {
-  "version": "0.6.55",
-  "version_code": 62,
-  "apk": "soil-studio-0.6.55-debug.apk",
-  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.55/soil-studio-0.6.55-debug.apk",
-  "sha256": "91E13A6B43C07ADFF14DB0E52C287985997FA825C071666478F6256CB7210E2C",
-  "notes": "Hfseed 0.6.55。更新下载在 GitHub 不通时改走国内镜像，下载完成后仍核对 SHA-256。"
+  "version": "0.6.56",
+  "version_code": 63,
+  "apk": "soil-studio-0.6.56-debug.apk",
+  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.56/soil-studio-0.6.56-debug.apk",
+  "sha256": "1E6277A77BC7A72F0ECDB34271DA8582BA1C45F3C83F28DC1E2821ADF55AC855",
+  "notes": "Hfseed 0.6.56。修正全部地块时点 AI 建议卡片导致页面卡死。"
 }
