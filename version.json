@@ -1,8 +1,8 @@
 {
-  "version": "0.6.54",
-  "version_code": 61,
-  "apk": "soil-studio-0.6.54-debug.apk",
-  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.54/soil-studio-0.6.54-debug.apk",
-  "sha256": "FF010E905BF88D43FAE1462410AAD083A35B9A62E401393ED36F5005C7970F22",
-  "notes": "Hfseed 0.6.54。插入传感器时，应用内连接提示会等系统询问和 USB 授权结束后再出现。"
+  "version": "0.6.55",
+  "version_code": 62,
+  "apk": "soil-studio-0.6.55-debug.apk",
+  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.55/soil-studio-0.6.55-debug.apk",
+  "sha256": "91E13A6B43C07ADFF14DB0E52C287985997FA825C071666478F6256CB7210E2C",
+  "notes": "Hfseed 0.6.55。更新下载在 GitHub 不通时改走国内镜像，下载完成后仍核对 SHA-256。"
 }
