@@ -1,8 +1,8 @@
 {
-  "version": "0.6.59",
-  "version_code": 66,
-  "apk": "soil-studio-0.6.59-debug.apk",
-  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.59/soil-studio-0.6.59-debug.apk",
-  "sha256": "8994C71CA93F5AB27698A8CAD443F423BEE346486A2E63FD4E1BF94DEC6F4FB4",
-  "notes": "Hfseed 0.6.59。更新先走国内线路，下载可以在后台继续。"
+  "version": "0.6.60",
+  "version_code": 67,
+  "apk": "soil-studio-0.6.60-debug.apk",
+  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.60/soil-studio-0.6.60-debug.apk",
+  "sha256": "8DDAF7FE2D28D250CAC151AAFFC130F3D1C660F8C9DBD4EED5A9DAB1724D91FC",
+  "notes": "Hfseed 0.6.60。AI 回复里的表格会画成表格。有更新时先只显示更新面板，关掉后再提示传感器。"
 }
