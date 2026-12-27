@@ -1,8 +1,8 @@
 {
-  "version": "0.6.62",
-  "version_code": 69,
-  "apk": "soil-studio-0.6.62-debug.apk",
-  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.62/soil-studio-0.6.62-debug.apk",
-  "sha256": "7C6135958E2A1559F86E1BE179B65AEAE16A02402C26269B1986344B35208A57",
-  "notes": "Hfseed 0.6.62。桌面图标按屏幕密度重做。按住说话没有结果时会改试下一个系统识别服务。"
+  "version": "0.6.63",
+  "version_code": 70,
+  "apk": "soil-studio-0.6.63-debug.apk",
+  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.63/soil-studio-0.6.63-debug.apk",
+  "sha256": "966E44AF20902285F144517F2D20390FE226975CBE270BF21E55A920CFBD48FD",
+  "notes": "Hfseed 0.6.63。更新下载支持断点续传。下载完成后会提醒，并询问现在安装还是待会安装。"
 }
