@@ -1,8 +1,8 @@
 {
-  "version": "0.6.58",
-  "version_code": 65,
-  "apk": "soil-studio-0.6.58-debug.apk",
-  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.58/soil-studio-0.6.58-debug.apk",
-  "sha256": "80DAE731BDD80C2B7BC7F76A7ACF908AF08F536F8C52DC7B94FBD27D33ACB835",
-  "notes": "Hfseed 0.6.58。每次提问重新读取当前地块，旧对话也能看到后来新增的地块和采样。"
+  "version": "0.6.59",
+  "version_code": 66,
+  "apk": "soil-studio-0.6.59-debug.apk",
+  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.59/soil-studio-0.6.59-debug.apk",
+  "sha256": "8994C71CA93F5AB27698A8CAD443F423BEE346486A2E63FD4E1BF94DEC6F4FB4",
+  "notes": "Hfseed 0.6.59。更新先走国内线路，下载可以在后台继续。"
 }
