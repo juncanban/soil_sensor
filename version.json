@@ -1,8 +1,8 @@
 {
-  "version": "0.6.78",
-  "version_code": 85,
-  "apk": "soil-studio-0.6.78-debug.apk",
-  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.78/soil-studio-0.6.78-debug.apk",
-  "sha256": "F47F0A148B344884699E0AFC3C35FA4625CC073549D255AA2B00935FAF4FBAE3",
-  "notes": "Hfseed 0.6.78。按住说话按当前识别服务的实际能力适配麦克风，不再按 Android 版本写死路径。"
+  "version": "0.6.79",
+  "version_code": 86,
+  "apk": "soil-studio-0.6.79-debug.apk",
+  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.79/soil-studio-0.6.79-debug.apk",
+  "sha256": "8EC8417540981F8D7312C49F1ED7F3D1FE625803087C35E3B80A39B5E6C183D8",
+  "notes": "Hfseed 0.6.79。按住说话最长 5 分钟。长录音会分段再解析，再把各段文字接在一起。"
 }
