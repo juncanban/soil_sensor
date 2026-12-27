@@ -1,8 +1,8 @@
 {
-  "version": "0.6.70",
-  "version_code": 77,
-  "apk": "soil-studio-0.6.70-debug.apk",
-  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.70/soil-studio-0.6.70-debug.apk",
-  "sha256": "DA901188AD2EFB6B2F065C456F588968C79B7B96734B5A90F45E3A6D37EC2D04",
-  "notes": "Hfseed 0.6.70。弱网时语音线路同时连接。设备底栏只留红色叉。种植标准下改问这块地适不适合种当前作物。"
+  "version": "0.6.71",
+  "version_code": 78,
+  "apk": "soil-studio-0.6.71-debug.apk",
+  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.71/soil-studio-0.6.71-debug.apk",
+  "sha256": "BFF971A51B9847CD8D4C231B1EB60E6F7085896B763527E20F97A9A3554C618D",
+  "notes": "Hfseed 0.6.71。台账 Excel 带标题、汇总、蓝底表头，列宽按数据和单位留开。"
 }
