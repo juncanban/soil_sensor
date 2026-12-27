@@ -1,8 +1,8 @@
 {
-  "version": "0.6.75",
-  "version_code": 82,
-  "apk": "soil-studio-0.6.75-debug.apk",
-  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.75/soil-studio-0.6.75-debug.apk",
-  "sha256": "A2C2279A4CD7B77679D3D83907BC5E83C509DE6DCC8D7A2C9C67C41320179C3E",
-  "notes": "Hfseed 0.6.75。按住说话会先收齐这一次的整段识别结果，再发送。聊天框里原来的文字不参与这次发送。"
+  "version": "0.6.76",
+  "version_code": 83,
+  "apk": "soil-studio-0.6.76-debug.apk",
+  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.76/soil-studio-0.6.76-debug.apk",
+  "sha256": "90D190A2F72771A95BCDB7B454EACF39758A0B32F2F861449B7252E1F4EC18AC",
+  "notes": "Hfseed 0.6.76。按住说话会在一句结束后继续听，松手后收齐整段再发送。安装按钮改成同样大小。"
 }
