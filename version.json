@@ -1,8 +1,8 @@
 {
-  "version": "0.6.73",
-  "version_code": 80,
-  "apk": "soil-studio-0.6.73-debug.apk",
-  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.73/soil-studio-0.6.73-debug.apk",
-  "sha256": "DA5905FB63E2C7BA9240D08E32C92A1B0F1D35D8C25C2E72A1EBD298D4BAA70E",
-  "notes": "Hfseed 0.6.73。一次语音识别结束后删掉这次录音，下一次按住说话重新录。"
+  "version": "0.6.74",
+  "version_code": 81,
+  "apk": "soil-studio-0.6.74-debug.apk",
+  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.74/soil-studio-0.6.74-debug.apk",
+  "sha256": "7554C9AD4D802B8EF6862FC515B45E1EE5A68D059597DBAAFF57E238A277B675",
+  "notes": "Hfseed 0.6.74。按住说话会把这一次听到的各句接在一起再发送，后一句不再盖掉前一句。"
 }
