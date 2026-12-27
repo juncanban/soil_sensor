@@ -1,8 +1,8 @@
 {
-  "version": "0.6.52",
-  "version_code": 59,
-  "apk": "soil-studio-0.6.52-debug.apk",
-  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.52/soil-studio-0.6.52-debug.apk",
-  "sha256": "BD985B79EF3059C2C8E11B1AE9189B256128EAF6061721557DAB5B0FE634D839",
-  "notes": "Hfseed 0.6.52。AI 页当前配置可以点叉去掉，去掉后按全部地块的最近采样分析各地块长势与建议。"
+  "version": "0.6.53",
+  "version_code": 60,
+  "apk": "soil-studio-0.6.53-debug.apk",
+  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.53/soil-studio-0.6.53-debug.apk",
+  "sha256": "B3AD4D5203DF862FEE045A9A5DB0D3050BF5C8901F53222ECA0DC826315BF274",
+  "notes": "Hfseed 0.6.53。发现新版本后，软件在内部下载安装包，下载完成后只需确认安装。"
 }
