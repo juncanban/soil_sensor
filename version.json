@@ -1,8 +1,8 @@
 {
-  "version": "0.6.68",
-  "version_code": 75,
-  "apk": "soil-studio-0.6.68-debug.apk",
-  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.68/soil-studio-0.6.68-debug.apk",
-  "sha256": "4063C089C9AF7586BA466DE7EE9830196038E762A2D9F0901BF52AF3947C08C8",
-  "notes": "Hfseed 0.6.68。安装包下载完成后，点现在安装会直接打开系统安装页。"
+  "version": "0.6.69",
+  "version_code": 76,
+  "apk": "soil-studio-0.6.69-debug.apk",
+  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.69/soil-studio-0.6.69-debug.apk",
+  "sha256": "65C97C229251FB559B9D4CDE46FF6E8BF5385683A4EE7A23751EC7D9BBB1FA3C",
+  "notes": "Hfseed 0.6.69。按钮点一次就执行。已经装上或更旧的更新包会删掉。"
 }
