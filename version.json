@@ -1,8 +1,8 @@
 {
-  "version": "0.6.69",
-  "version_code": 76,
-  "apk": "soil-studio-0.6.69-debug.apk",
-  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.69/soil-studio-0.6.69-debug.apk",
-  "sha256": "65C97C229251FB559B9D4CDE46FF6E8BF5385683A4EE7A23751EC7D9BBB1FA3C",
-  "notes": "Hfseed 0.6.69。按钮点一次就执行。已经装上或更旧的更新包会删掉。"
+  "version": "0.6.70",
+  "version_code": 77,
+  "apk": "soil-studio-0.6.70-debug.apk",
+  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.70/soil-studio-0.6.70-debug.apk",
+  "sha256": "DA901188AD2EFB6B2F065C456F588968C79B7B96734B5A90F45E3A6D37EC2D04",
+  "notes": "Hfseed 0.6.70。弱网时语音线路同时连接。设备底栏只留红色叉。种植标准下改问这块地适不适合种当前作物。"
 }
