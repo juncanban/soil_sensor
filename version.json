@@ -1,8 +1,8 @@
 {
-  "version": "0.6.67",
-  "version_code": 74,
-  "apk": "soil-studio-0.6.67-debug.apk",
-  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.67/soil-studio-0.6.67-debug.apk",
-  "sha256": "5FAE5429F3D9EF36236FE95D52703DDC9C8ADCC17D640149F33FEAF9145F4E0F",
-  "notes": "Hfseed 0.6.67。按住说话时可以连续说几句，松手后发送整段识别结果。"
+  "version": "0.6.68",
+  "version_code": 75,
+  "apk": "soil-studio-0.6.68-debug.apk",
+  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.68/soil-studio-0.6.68-debug.apk",
+  "sha256": "4063C089C9AF7586BA466DE7EE9830196038E762A2D9F0901BF52AF3947C08C8",
+  "notes": "Hfseed 0.6.68。安装包下载完成后，点现在安装会直接打开系统安装页。"
 }
