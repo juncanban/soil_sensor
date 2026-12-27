@@ -1,8 +1,8 @@
 {
-  "version": "0.6.65",
-  "version_code": 72,
-  "apk": "soil-studio-0.6.65-debug.apk",
-  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.65/soil-studio-0.6.65-debug.apk",
-  "sha256": "07F5CB36AE1790134BF46ED78D3E927BB77EEAECB70888519F9FA459731ECCBC",
-  "notes": "Hfseed 0.6.65。安装更新前核对安装包。更新进行中如果出现更新的版本，会改下最新版。"
+  "version": "0.6.66",
+  "version_code": 73,
+  "apk": "soil-studio-0.6.66-debug.apk",
+  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.66/soil-studio-0.6.66-debug.apk",
+  "sha256": "9669107ACE468F527721FD327B65A0BC6A976AC9D51D3529F70C31413F4B5F81",
+  "notes": "Hfseed 0.6.66。适配 Android 8 及以上、32 位和 64 位手机，以及没有 USB 主机、麦克风或定位硬件的设备。"
 }
