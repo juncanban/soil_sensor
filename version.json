@@ -1,8 +1,8 @@
 {
-  "version": "0.6.56",
-  "version_code": 63,
-  "apk": "soil-studio-0.6.56-debug.apk",
-  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.56/soil-studio-0.6.56-debug.apk",
-  "sha256": "1E6277A77BC7A72F0ECDB34271DA8582BA1C45F3C83F28DC1E2821ADF55AC855",
-  "notes": "Hfseed 0.6.56。修正全部地块时点 AI 建议卡片导致页面卡死。"
+  "version": "0.6.57",
+  "version_code": 64,
+  "apk": "soil-studio-0.6.57-debug.apk",
+  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.57/soil-studio-0.6.57-debug.apk",
+  "sha256": "9192048A037CE6DD3C122AEFBB944AF41ED551924B6EE0855EFE9CDC7E836DBA",
+  "notes": "Hfseed 0.6.57。定位成功后保存当前位置。应用内库为空时，从文档/Hfseed 读回地块和检测记录。"
 }
