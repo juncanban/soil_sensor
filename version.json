@@ -1,8 +1,8 @@
 {
-  "version": "0.6.77",
-  "version_code": 84,
-  "apk": "soil-studio-0.6.77-debug.apk",
-  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.77/soil-studio-0.6.77-debug.apk",
-  "sha256": "638C5F63B42A1B38B4AA3C3E4E1280AD3622858A618A48F1F41DDA117DD4CEDF",
-  "notes": "Hfseed 0.6.77。Android 12 按住说话时同一个识别器会一直拿着麦克风。有本机识别时先用本机识别，网络失败后换下一个服务。"
+  "version": "0.6.78",
+  "version_code": 85,
+  "apk": "soil-studio-0.6.78-debug.apk",
+  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.78/soil-studio-0.6.78-debug.apk",
+  "sha256": "F47F0A148B344884699E0AFC3C35FA4625CC073549D255AA2B00935FAF4FBAE3",
+  "notes": "Hfseed 0.6.78。按住说话按当前识别服务的实际能力适配麦克风，不再按 Android 版本写死路径。"
 }
