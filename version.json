@@ -1,0 +1,8 @@
+{
+  "version": "0.6.51",
+  "version_code": 58,
+  "apk": "soil-studio-0.6.51-debug.apk",
+  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.51/soil-studio-0.6.51-debug.apk",
+  "sha256": "6683A53ED7553EA614ADB2AEBE44CF796B6E9E33FD76F3A0E9987F850B88BE19",
+  "notes": "Hfseed 0.6.51。配置页可查看当前版本、最新版本和是否更新。采样锁定按设置次数对实际采到的读数取平均。播报使用在线晓晓女声。"
+}
