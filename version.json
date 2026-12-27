@@ -1,8 +1,8 @@
 {
-  "version": "0.6.51",
-  "version_code": 58,
-  "apk": "soil-studio-0.6.51-debug.apk",
-  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.51/soil-studio-0.6.51-debug.apk",
-  "sha256": "6683A53ED7553EA614ADB2AEBE44CF796B6E9E33FD76F3A0E9987F850B88BE19",
-  "notes": "Hfseed 0.6.51。配置页可查看当前版本、最新版本和是否更新。采样锁定按设置次数对实际采到的读数取平均。播报使用在线晓晓女声。"
+  "version": "0.6.52",
+  "version_code": 59,
+  "apk": "soil-studio-0.6.52-debug.apk",
+  "apk_url": "https://github.com/juncanban/soil_sensor/releases/download/v0.6.52/soil-studio-0.6.52-debug.apk",
+  "sha256": "BD985B79EF3059C2C8E11B1AE9189B256128EAF6061721557DAB5B0FE634D839",
+  "notes": "Hfseed 0.6.52。AI 页当前配置可以点叉去掉，去掉后按全部地块的最近采样分析各地块长势与建议。"
 }
